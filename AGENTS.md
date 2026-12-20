@@ -5,12 +5,11 @@ Keep work direct, scoped, and concise. Inspect existing code before changing it;
 ## Safety and Git
 
 - Work only inside this repository.
-- **NEVER PUSH DIRECTLY TO `main`**: Following this initial repository setup, all future feature work, bug fixes, UI updates, and modifications must be created and pushed to dedicated feature branches (e.g. `feature/<name>` or `fix/<name>`), never directly to `main`. Merges into `main` must occur exclusively through GitHub Pull Requests (PR).
-- **FRESH BASE**: Before starting any new branch or feature work, always ensure `main` is clean and up to date by running `git pull origin main`.
-- **STRICT PUSH POLICY**: Local `git add` and `git commit` are permitted, but NEVER run `git push` (even to feature branches) unless the user explicitly types the secret phrase: `push mango`. Under no circumstances should direct pushes to `main` ever be executed; pushes are strictly restricted to feature branches for PR review.
+- **SOLO DEVELOPER WORKFLOW — NO PULL REQUESTS**: The repository owner codes solo on this project. Do not create GitHub Pull Requests, do not prepare PR titles/bodies/drafts, and do not require PR-based merges into `main`. Work directly on `main` (or merge locally into `main` when a branch is explicitly used).
+- **FRESH BASE**: Before starting new work, ensure `main` is clean and up to date by running `git pull origin main` when appropriate.
+- **STRICT PUSH POLICY**: Local `git add` and `git commit` are permitted, but **NEVER run `git push`** unless the user explicitly says to push in the current request.
 - For coding tasks, split work into small logical commits by feature or concern instead of one large commit.
 - Give every commit a clear subject and a concise description in the message body. Explain the concrete problem, what changes for the user, and why the change matters in plain language.
-- Prepare a readable pull request description for the final branch handoff, covering the combined outcome and validation.
 - Report every commit created, including its short hash and subject.
 - Preserve unrelated user changes.
 - Never store real IP addresses, hostnames, credentials, private keys, or secrets. Use placeholders such as `<SERVER_IP>`.
