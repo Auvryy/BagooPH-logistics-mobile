@@ -1,12 +1,10 @@
 import 'package:flutter/material.dart';
 
 class AppColors {
-  // Bagoo Primary Identity
   static const Color primary = Color(0xFFE00D42);
   static const Color primaryDark = Color(0xFFC20836);
   static const Color primaryLight = Color(0xFFFF2E63);
 
-  // High-Contrast Industrial Dark Palette (Optimized for scanner readability)
   static const Color background = Color(0xFF0F1012);
   static const Color surface = Color(0xFF18191D);
   static const Color surfaceElevated = Color(0xFF22242A);
@@ -18,7 +16,6 @@ class AppColors {
   static const Color textSecondary = Color(0xFFA1A1AA);
   static const Color textMuted = Color(0xFF71717A);
 
-  // High-Visibility Logistics Status Colors
   static const Color success = Color(0xFF10B981);
   static const Color successSurface = Color(0xFF064E3B);
   static const Color warning = Color(0xFFF59E0B);
